@@ -1,13 +1,14 @@
 {
-  "version": "0.1.0-beta.3",
-  "build": 17,
-  "url": "https://github.com/jaegap-lee/offring-releases/releases/download/v0.1.0-beta.3/OffRing-win-x64-0.1.0-beta.3.zip",
-  "sha256": "2147192ad80babb89c4c0bd6dd77da2da507b45c324823204f045c6546f867ee",
+  "version": "0.1.0-beta.4",
+  "build": 21,
+  "url": "https://github.com/jaegap-lee/offring-releases/releases/download/v0.1.0-beta.4/OffRing-win-x64-0.1.0-beta.4.zip",
+  "sha256": "ca068cff6e6439f618a264e1c5d7d51516b16e49d7e1939d05eca27b0dae3a03",
   "minBuild": 0,
   "notes": [
-    "업데이트 확인 — 설정과 작업 표시줄 아이콘 메뉴에서 새 버전을 받아요.",
-    "그룹웨어를 쓰는 중에도 끊기지 않아요 — 브라우저 확장이 Edge·Chrome 로그인으로 근무시간을 읽어요.",
-    "켤 때마다 다시 로그인하지 않아요.",
-    "미니 창을 Ctrl을 누르고 ✕로 숨겨요."
+    "켜면 화면 오른쪽 아래에 켜졌다는 카드가 잠깐 떠요.",
+    "그룹웨어 연동을 안 쓰면 근무일 처음 켤 때 오늘 종료 시각을 묻고, 남은 시간을 바로 보여 줘요.",
+    "미니 창이 켜져 있는데 안 보이면 왜 숨었는지 알려 줘요.",
+    "처음 보는 모니터가 연결되면 미니 창을 보일지 물어봐요.",
+    "시간 칸은 누르면 바로 덮어쓰고, 1129처럼 숫자만 쳐도 11:29로 고쳐 줘요."
   ]
 }

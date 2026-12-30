@@ -1,10 +1,12 @@
 {
   "version": "0.1.0-beta.4",
-  "build": 21,
-  "url": "https://github.com/jaegap-lee/offring-releases/releases/download/v0.1.0-beta.4/OffRing-win-x64-0.1.0-beta.4.zip",
-  "sha256": "ca068cff6e6439f618a264e1c5d7d51516b16e49d7e1939d05eca27b0dae3a03",
+  "build": 25,
+  "url": "https://github.com/jaegap-lee/offring-releases/releases/download/v0.1.0-beta.4/OffRing-win-x64-0.1.0-beta.4-b25.zip",
+  "sha256": "112e560693d69218bcb3810fb34a81c4d13611ff75999f3bbd1111e42806e8ac",
   "minBuild": 0,
   "notes": [
+    "시간 칸을 누르고 치면 원래 값을 바로 덮어써요. 이미 누른 칸을 다시 눌러도, 다른 창에 갔다 와도 같아요.",
+    "시간 칸에는 숫자 4개까지만 들어가요.",
     "켜면 화면 오른쪽 아래에 켜졌다는 카드가 잠깐 떠요.",
     "그룹웨어 연동을 안 쓰면 근무일 처음 켤 때 오늘 종료 시각을 묻고, 남은 시간을 바로 보여 줘요.",
     "미니 창이 켜져 있는데 안 보이면 왜 숨었는지 알려 줘요.",
